@@ -10,11 +10,11 @@ A short demo of this project can be seen on [youtube](https://youtu.be/EQbsywy5l
 
 ### Robot with Controller
 
-<img src="./Pictures/robot.jpg" style="zoom:20%;" />
+![](https://github.com/AJG07/RC_Surveillance_Vehicle/blob/main/Pictures/robot.jpg)
 
 ### Controller Interface with Web Live Stream
 
-<img src="./Pictures/interface.png" style="zoom:30%;" />
+![](https://github.com/AJG07/RC_Surveillance_Vehicle/blob/main/Pictures/interface.png)
 
 
 ## Hardware Platform
@@ -37,7 +37,8 @@ A short demo of this project can be seen on [youtube](https://youtu.be/EQbsywy5l
 
 The project uses both a Raspberry Pi and an Mbed microcontroller. The Pi is responsible for communicating directly with the user PC over WiFi, receiving commands from the controller and sending the camera video stream. The Pi is then connected to the Mbed through a USB serial connection, where the Pi will forward the commands from the controller to the Mbed. The Mbed is then responsible for controlling all of the IO devices. The motors, speaker, and servo all use PWM while the Sonar takes advantage of one DigitalOut and one DigitalIn pin in combination with a timer to detect distance.
 
-<img src="./Pictures/block diagram.png" style="zoom:33%;" />
+![](https://github.com/AJG07/RC_Surveillance_Vehicle/blob/main/Pictures/block%20diagram.png)
+
 
 ### Hardware Schematic
 
@@ -47,13 +48,14 @@ For the audio system and lidar wiring, connect the positive terminal of the spea
 
 For the motor system, make sure that VM is plugged into the 5V supply, whereas VCC is plugged into the 3.3V power supply. Similarly, the servo should be plugged into the 5V power line.
 
-<img src="./Pictures/schematic.png" style="zoom:33%;" />
+![](https://github.com/AJG07/RC_Surveillance_Vehicle/blob/main/Pictures/schematic.png)
+
 
 ## Software Platform
 
 ### Software Block Diagram
 
-![](./Pictures/software.jpg)
+![](https://github.com/AJG07/RC_Surveillance_Vehicle/blob/main/Pictures/software.png)
 
 ### Handheld Controller to Pi
 
@@ -92,7 +94,7 @@ Clone this repository using command: `git clone https://github.com/AJG07/RC_Surv
 
 Run the code using: `python ./general_driver.py`
 
-<img src="./Pictures/joy.png" style="zoom:33%;" />
+![](https://github.com/AJG07/RC_Surveillance_Vehicle/blob/main/Pictures/joy.png)
 
 Set up the Raspberry Pi environment, connect the **user's computer** and the **Raspberry Pi** on the same network. Change the `server_ip` in the `pb_driver.py` to the IP address of the Pi.
 
@@ -100,7 +102,7 @@ Run the server code on the Raspberry Pi.
 
 On the user's computer, execute the command: `python ./pb_driver.py`.
 
-<img src="./Pictures/IP.png" style="zoom:33%;" />
+![](https://github.com/AJG07/RC_Surveillance_Vehicle/blob/main/Pictures/IP.png)
 
 If there are no error messages, it indicates that the Raspberry Pi has successfully received the sent string, confirming the successful transmission of signals from the Xbox.
 
@@ -116,11 +118,11 @@ Server functions are performed within the Raspberry Pi. You can interact with th
 
 Ensure that the Pi and the user's laptop are on the same network. We have provided a **makefile** for the code. You can navigate to the folder and execute the `make` command directly to generate the required executable files. (Note: You need to modify the `server_ip` to the current IP address of the Raspberry Pi.)
 
-<img src="./Pictures/server_ip.png" style="zoom:33%;" />
+![](https://github.com/AJG07/RC_Surveillance_Vehicle/blob/main/Pictures/server_ip.png)
 
 This code requires a wired connection between the Raspberry Pi and the MBED. Otherwise, an error will occur.
 
-<img src="./Pictures/connect_embed.png" style="zoom:33%;" />
+![](https://github.com/AJG07/RC_Surveillance_Vehicle/blob/main/Pictures/connect_embed.png)
 
 So, first, run the `RobotController.cpp` program on the Pi. Then, run the `pb_driver.py` program on the user's side. The Pi will receive data sent by the user and transmit the data to the MBED through the serial port.
 
